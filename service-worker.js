@@ -1,4 +1,4 @@
-const CACHE_NAME = 'spm-shell-v10';
+const CACHE_NAME = 'spm-shell-v11';
 const APP_FILES = ['./','./index.html','./styles.css','./database.js','./app.js','./manifest.json','./assets/icons/icon-192.svg','./assets/icons/icon-512.svg','./assets/icons/spm-logo.svg','./drive-backup.js'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)).then(() => self.skipWaiting()));
