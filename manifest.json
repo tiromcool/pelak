@@ -2,7 +2,7 @@
   "id": "./",
   "name": "SPM مدیریت پلاک رانندگان",
   "short_name": "SPM پلاک",
-  "description": "SPM | مدیریت آفلاین مشتریان، رانندگان و پلاک خودروها",
+  "description": "SPM | نسخه 1.1.0 | مدیریت آفلاین مشتریان، رانندگان و پلاک خودروها",
   "lang": "fa",
   "dir": "rtl",
   "start_url": "./index.html",
@@ -23,5 +23,6 @@
       "type": "image/svg+xml",
       "purpose": "any maskable"
     }
-  ]
+  ],
+  "version": "1.1.0"
 }
