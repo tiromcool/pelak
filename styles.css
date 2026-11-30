@@ -456,3 +456,5 @@ body.compact .customer-card:hover{transform:translateY(-2px)}
 .logo-actions{display:flex;gap:8px;flex-wrap:wrap}
 .logo-help{margin-top:10px}
 @media(max-width:600px){.logo-adjustments{grid-template-columns:1fr}.logo-settings-head{align-items:flex-start}}
+
+.version-badge{display:inline-flex;align-items:center;margin-top:6px;padding:3px 9px;border-radius:999px;font-size:10px;font-weight:700;letter-spacing:.2px;color:#c9dcff;background:rgba(95,143,235,.14);border:1px solid rgba(150,185,255,.25);box-shadow:0 0 12px rgba(95,143,235,.12)}
