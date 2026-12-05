@@ -22,15 +22,7 @@
       "buildResources": "build"
     },
     "files": [
-      "main.js",
-      "../index.html",
-      "../styles.css",
-      "../database.js",
-      "../app.js",
-      "../drive-backup.js",
-      "../manifest.json",
-      "../service-worker.js",
-      "../assets/**/*"
+      "main.js"
     ],
     "extraMetadata": {
       "main": "main.js"
@@ -55,6 +47,22 @@
       "shortcutName": "SPM مدیریت پلاک رانندگان",
       "deleteAppDataOnUninstall": false,
       "runAfterFinish": true
-    }
+    },
+    "extraResources": [
+      {
+        "from": "..",
+        "to": "app",
+        "filter": [
+          "index.html",
+          "styles.css",
+          "database.js",
+          "app.js",
+          "drive-backup.js",
+          "manifest.json",
+          "service-worker.js",
+          "assets/**/*"
+        ]
+      }
+    ]
   }
 }
