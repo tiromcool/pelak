@@ -1,0 +1,60 @@
+{
+  "name": "spm-driver-plate-manager",
+  "version": "1.2.4",
+  "description": "SPM مدیریت پلاک رانندگان",
+  "author": "Saeid Parvaneh",
+  "license": "UNLICENSED",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis --x64"
+  },
+  "devDependencies": {
+    "electron": "^36.3.2",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "ir.saeidparvaneh.spm.plate-manager",
+    "productName": "SPM مدیریت پلاک رانندگان",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "../index.html",
+      "../styles.css",
+      "../database.js",
+      "../app.js",
+      "../drive-backup.js",
+      "../manifest.json",
+      "../service-worker.js",
+      "../assets/**/*"
+    ],
+    "extraMetadata": {
+      "main": "main.js"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "SPM-Plate-Manager-Setup-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "SPM مدیریت پلاک رانندگان",
+      "deleteAppDataOnUninstall": false,
+      "runAfterFinish": true
+    }
+  }
+}
